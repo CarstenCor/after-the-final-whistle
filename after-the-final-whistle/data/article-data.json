@@ -1,0 +1,466 @@
+{
+  "cases": [
+    {
+      "year": "2006",
+      "name": "Ukraine",
+      "delta": 5236183,
+      "pct": 30.361914593921846,
+      "before": 17245892,
+      "after": 22482075
+    },
+    {
+      "year": "2010",
+      "name": "United States",
+      "delta": 4737453,
+      "pct": 11.08523814907843,
+      "before": 42736592,
+      "after": 47474045
+    },
+    {
+      "year": "2014",
+      "name": "Mexico",
+      "delta": 7424546,
+      "pct": 33.76988986203668,
+      "before": 21985698,
+      "after": 29410244
+    },
+    {
+      "year": "2018",
+      "name": "Croatia",
+      "delta": 1454361,
+      "pct": 10.421568926725893,
+      "before": 13955298,
+      "after": 15409659
+    },
+    {
+      "year": "2022",
+      "name": "Switzerland",
+      "delta": 4020238,
+      "pct": 125.82624924453948,
+      "before": 3195071,
+      "after": 7215309
+    }
+  ],
+  "origins": [
+    {
+      "country": "Germany",
+      "iso": "DEU",
+      "region": "Europe",
+      "scandi": false,
+      "before": 2615900,
+      "after": 2881284,
+      "lat": 50.962,
+      "lon": 9.678
+    },
+    {
+      "country": "United States",
+      "iso": "USA",
+      "region": "North America",
+      "scandi": false,
+      "before": 451947,
+      "after": 626035,
+      "lat": 39.0,
+      "lon": -98.0
+    },
+    {
+      "country": "Slovenia",
+      "iso": "SVN",
+      "region": "Europe",
+      "scandi": false,
+      "before": 1297681,
+      "after": 1426246,
+      "lat": 46.061,
+      "lon": 14.915
+    },
+    {
+      "country": "United Kingdom",
+      "iso": "GBR",
+      "region": "Europe",
+      "scandi": false,
+      "before": 750675,
+      "after": 859189,
+      "lat": 54.403,
+      "lon": -2.116
+    },
+    {
+      "country": "France",
+      "iso": "FRA",
+      "region": "Europe",
+      "scandi": false,
+      "before": 536072,
+      "after": 629231,
+      "lat": 46.696,
+      "lon": 2.552
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "iso": "BIH",
+      "region": "Europe",
+      "scandi": false,
+      "before": 354018,
+      "after": 433467,
+      "lat": 44.091,
+      "lon": 18.068
+    },
+    {
+      "country": "Hungary",
+      "iso": "HUN",
+      "region": "Europe",
+      "scandi": false,
+      "before": 545789,
+      "after": 617391,
+      "lat": 47.087,
+      "lon": 19.448
+    },
+    {
+      "country": "Italy",
+      "iso": "ITA",
+      "region": "Europe",
+      "scandi": false,
+      "before": 1110219,
+      "after": 1175069,
+      "lat": 44.732,
+      "lon": 11.077
+    },
+    {
+      "country": "Spain",
+      "iso": "ESP",
+      "region": "Europe",
+      "scandi": false,
+      "before": 250387,
+      "after": 308704,
+      "lat": 40.091,
+      "lon": -3.465
+    },
+    {
+      "country": "Ukraine",
+      "iso": "UKR",
+      "region": "Europe",
+      "scandi": false,
+      "before": 77857,
+      "after": 134038,
+      "lat": 49.725,
+      "lon": 32.141
+    },
+    {
+      "country": "Austria",
+      "iso": "AUT",
+      "region": "Europe",
+      "scandi": false,
+      "before": 1331215,
+      "after": 1385004,
+      "lat": 47.519,
+      "lon": 14.131
+    },
+    {
+      "country": "Canada",
+      "iso": "CAN",
+      "region": "North America",
+      "scandi": false,
+      "before": 136519,
+      "after": 187145,
+      "lat": 56.0,
+      "lon": -100.0
+    },
+    {
+      "country": "Netherlands",
+      "iso": "NLD",
+      "region": "Europe",
+      "scandi": false,
+      "before": 442692,
+      "after": 484317,
+      "lat": 52.422,
+      "lon": 5.611
+    },
+    {
+      "country": "Ireland",
+      "iso": "IRL",
+      "region": "Europe",
+      "scandi": false,
+      "before": 76685,
+      "after": 111088,
+      "lat": 53.079,
+      "lon": -7.799
+    },
+    {
+      "country": "Serbia",
+      "iso": "SRB",
+      "region": "Europe",
+      "scandi": false,
+      "before": 122881,
+      "after": 151295,
+      "lat": 44.19,
+      "lon": 20.788
+    },
+    {
+      "country": "Russia",
+      "iso": "RUS",
+      "region": "Europe",
+      "scandi": false,
+      "before": 119689,
+      "after": 139147,
+      "lat": 55.75,
+      "lon": 37.62
+    },
+    {
+      "country": "Romania",
+      "iso": "ROU",
+      "region": "Europe",
+      "scandi": false,
+      "before": 104991,
+      "after": 123806,
+      "lat": 45.733,
+      "lon": 24.973
+    },
+    {
+      "country": "Switzerland",
+      "iso": "CHE",
+      "region": "Europe",
+      "scandi": false,
+      "before": 250601,
+      "after": 268206,
+      "lat": 46.719,
+      "lon": 7.464
+    },
+    {
+      "country": "Portugal",
+      "iso": "PRT",
+      "region": "Europe",
+      "scandi": false,
+      "before": 47817,
+      "after": 64411,
+      "lat": 39.607,
+      "lon": -8.272
+    },
+    {
+      "country": "Slovakia",
+      "iso": "SVK",
+      "region": "Europe",
+      "scandi": false,
+      "before": 425173,
+      "after": 439538,
+      "lat": 48.734,
+      "lon": 19.05
+    },
+    {
+      "country": "Denmark",
+      "iso": "DNK",
+      "region": "Europe",
+      "scandi": true,
+      "before": 123662,
+      "after": 136962,
+      "lat": 55.967,
+      "lon": 9.018
+    },
+    {
+      "country": "Finland",
+      "iso": "FIN",
+      "region": "Europe",
+      "scandi": false,
+      "before": 106400,
+      "after": 118756,
+      "lat": 63.252,
+      "lon": 27.276
+    },
+    {
+      "country": "Mexico",
+      "iso": "MEX",
+      "region": "North America",
+      "scandi": false,
+      "before": 13309,
+      "after": 21848,
+      "lat": 23.4,
+      "lon": -102.4
+    },
+    {
+      "country": "Belgium",
+      "iso": "BEL",
+      "region": "Europe",
+      "scandi": false,
+      "before": 202796,
+      "after": 211155,
+      "lat": 50.785,
+      "lon": 4.8
+    },
+    {
+      "country": "North Macedonia",
+      "iso": "MKD",
+      "region": "Europe",
+      "scandi": false,
+      "before": 30154,
+      "after": 35384,
+      "lat": 41.558,
+      "lon": 21.556
+    },
+    {
+      "country": "Norway",
+      "iso": "NOR",
+      "region": "Europe",
+      "scandi": true,
+      "before": 172077,
+      "after": 176696,
+      "lat": 61.8,
+      "lon": 9.6
+    },
+    {
+      "country": "Kosovo",
+      "iso": "KOS",
+      "region": "Europe",
+      "scandi": false,
+      "before": 11962,
+      "after": 15552,
+      "lat": 42.594,
+      "lon": 20.861
+    },
+    {
+      "country": "Albania",
+      "iso": "ALB",
+      "region": "Europe",
+      "scandi": false,
+      "before": 24020,
+      "after": 27065,
+      "lat": 40.655,
+      "lon": 20.114
+    },
+    {
+      "country": "Iceland",
+      "iso": "ISL",
+      "region": "Europe",
+      "scandi": false,
+      "before": 5030,
+      "after": 7988,
+      "lat": 64.779,
+      "lon": -18.674
+    },
+    {
+      "country": "Montenegro",
+      "iso": "MNE",
+      "region": "Europe",
+      "scandi": false,
+      "before": 19368,
+      "after": 21873,
+      "lat": 42.803,
+      "lon": 19.144
+    },
+    {
+      "country": "Greece",
+      "iso": "GRC",
+      "region": "Europe",
+      "scandi": false,
+      "before": 33521,
+      "after": 35404,
+      "lat": 39.493,
+      "lon": 21.726
+    },
+    {
+      "country": "Luxembourg",
+      "iso": "LUX",
+      "region": "Europe",
+      "scandi": false,
+      "before": 9105,
+      "after": 10896,
+      "lat": 49.734,
+      "lon": 6.078
+    },
+    {
+      "country": "Czechia",
+      "iso": "CZE",
+      "region": "Europe",
+      "scandi": false,
+      "before": 741757,
+      "after": 742248,
+      "lat": 49.882,
+      "lon": 15.378
+    },
+    {
+      "country": "Belarus",
+      "iso": "BLR",
+      "region": "Europe",
+      "scandi": false,
+      "before": 16160,
+      "after": 16463,
+      "lat": 53.822,
+      "lon": 28.418
+    },
+    {
+      "country": "Lithuania",
+      "iso": "LTU",
+      "region": "Europe",
+      "scandi": false,
+      "before": 45399,
+      "after": 45687,
+      "lat": 55.104,
+      "lon": 24.09
+    },
+    {
+      "country": "Malta",
+      "iso": "MLT",
+      "region": "Europe",
+      "scandi": false,
+      "before": 3006,
+      "after": 3253,
+      "lat": 35.91,
+      "lon": 14.43
+    },
+    {
+      "country": "Liechtenstein",
+      "iso": "LIE",
+      "region": "Europe",
+      "scandi": false,
+      "before": 1233,
+      "after": 1479,
+      "lat": 47.14,
+      "lon": 9.55
+    },
+    {
+      "country": "Bulgaria",
+      "iso": "BGR",
+      "region": "Europe",
+      "scandi": false,
+      "before": 64982,
+      "after": 65056,
+      "lat": 42.509,
+      "lon": 25.157
+    },
+    {
+      "country": "Latvia",
+      "iso": "LVA",
+      "region": "Europe",
+      "scandi": false,
+      "before": 26150,
+      "after": 24929,
+      "lat": 57.067,
+      "lon": 25.459
+    },
+    {
+      "country": "Poland",
+      "iso": "POL",
+      "region": "Europe",
+      "scandi": false,
+      "before": 934336,
+      "after": 932678,
+      "lat": 51.99,
+      "lon": 19.49
+    },
+    {
+      "country": "Estonia",
+      "iso": "EST",
+      "region": "Europe",
+      "scandi": false,
+      "before": 27782,
+      "after": 23977,
+      "lat": 58.725,
+      "lon": 25.867
+    },
+    {
+      "country": "Sweden",
+      "iso": "SWE",
+      "region": "Europe",
+      "scandi": true,
+      "before": 294281,
+      "after": 289699,
+      "lat": 65.859,
+      "lon": 19.017
+    }
+  ]
+}
